@@ -60,7 +60,7 @@
     <PackageReference Include="Remora.Discord.Pagination" Version="1.0.5" />
     <PackageReference Include="Remora.Discord.Rest" Version="28.0.0" />
     <PackageReference Include="Thoth.Json.Net" Version="8.0.0" />
-    <PackageReference Include="YamlDotNet" Version="11.2.1" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
     <PackageReference Update="FSharp.Core" Version="6.0.3-beta.22076.4" />
   </ItemGroup>
 </Project>
